@@ -206,15 +206,49 @@ syllabus = Syllabus()'''
 
 
 
-# bank Application  ---> acc_bal(private),display_details,deporit,withdraw ,details
- 
+#
+
+# n = int(input())
+# fact = 1
+# i = 1
+# while i<=n:
+#     fact *= i
+#     i += 1
+# print(fact)
 
 
+# def total(*numbers):
+#     print(sum(numbers))
 
+# total(1,2,3,4,8)
 
+# def details(**info):
+#     print(info)
 
+# details(name="bhaskar",age=24,Email="butra@gmail.com",f_name="Lakshmi Narayana")
 
+# square = lambda x: x * x
+# print(square(6))
 
+# numbers = [1, 2, 3, 4, 5, 6]
+
+# even = list(filter(lambda x: x % 2 == 0, numbers))
+# print(even)
+
+# students = [("Bhaskar", 55), ("Amit", 90), ("Neha", 78)]
+
+# sorted_list = sorted(students, key=lambda x: x[1])
+# print(sorted_list)
+
+try:
+    x = 10 / 0
+
+except ZeroDivisionError:
+    print("Error occurred")
+else:
+    print("Result:", x)
+finally:
+    print("Execution completed")
 
 
 
